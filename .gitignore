@@ -1,0 +1,24 @@
+# Made again by the tools, or by macOS and Windows themselves.
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Bb]uild/
+/[Bb]uilds/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+.vs/
+.idea/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
